@@ -1,0 +1,27 @@
+# Disk images, dumps and binary modules
+*.img
+*.img.*
+*.raw
+*.raw.*
+*.bin
+*.ko
+*.ko.*
+*.dtb
+*.dtbo
+*.xz
+*.gz
+*.zip
+*.tar
+X98H-Android/
+backups/
+dumps/
+
+# Local machine data
+.env
+.env.*
+*.pem
+*.key
+*.log
+device.json
+*.local
+__pycache__/
